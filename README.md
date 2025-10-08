@@ -41,7 +41,7 @@ quiz-app/
 
 ### Backend Kurulumu
 
-```bash
+```
 cd backend
 
 # Bağımlılıkları kur
@@ -73,8 +73,10 @@ php artisan db:seed
 # Sunucuyu başlat
 php artisan serve
 
+`````
 ### Frontend Kurulumu
 
+```
 cd frontend
 
 # Bağımlılıkları kur
@@ -82,6 +84,7 @@ npm install
 
 # Geliştirme sunucusunu başlat
 npm run dev
+```
 
 📡 API Endpoint'leri
 
@@ -99,6 +102,32 @@ POST /api/questions/{id}/check-answer - Cevap kontrolü
 ✅ MVC yapısı
 
 📸 Ekran Görüntüleri
+
 Ana Sayfa - Bölüm Listesi
 Kullanıcı farklı bölümler arasından seçim yapabilir.
+<img width="1912" height="939" alt="image" src="https://github.com/user-attachments/assets/cd7f9573-df75-4b8e-83db-a1d491cada62" />
 
+Quiz Sayfası
+Sorular ve cevap seçenekleri görüntülenir.
+<img width="1916" height="936" alt="image" src="https://github.com/user-attachments/assets/45f02d36-fd9a-4452-85cf-2ddd0d408bbb" />
+
+Geri Bildirim
+Doğru veya yanlış cevap hakkında anında bilgi verilir.
+<img width="1910" height="940" alt="image" src="https://github.com/user-attachments/assets/3a52f9fe-3813-43b1-9322-3afb800ef4d7" />
+
+Sonuç Ekranı
+Kullanıcının doğru ve yanlış cevaplarına göre detaylı sonuç ekranında bilgilendirme yapılır.
+<img width="1910" height="933" alt="image" src="https://github.com/user-attachments/assets/a433caa2-2a72-4280-8183-e50a16892a38" />
+
+
+🔧 Geliştirme Notları
+Backend: Laravel 11 ile modern PHP pratikleri uygulandı
+Frontend: React Hooks (useState, useEffect) kullanıldı
+CORS yapılandırması frontend-backend iletişimi için ayarlandı
+Database ilişkileri: sections → questions → answers (one-to-many)
+
+👨‍💻 Geliştirici
+
+BURAK BERK ŞAMA
+
+Proje, teknik değerlendirme amacıyla geliştirilmiştir.
